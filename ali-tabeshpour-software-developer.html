@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali TabeshPour - Software Developer</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 8mm 10mm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 10pt;
+            line-height: 1.4;
+            color: #000;
+            background: #fff;
+            max-width: 21cm;
+            margin: 0 auto;
+            padding: 1.5cm 1.5cm 1cm 1.5cm;
+        }
+
+        header {
+            margin-bottom: 0.8em;
+        }
+
+        h1 {
+            font-size: 24pt;
+            font-weight: 700;
+            color: #000;
+            display: inline;
+        }
+
+        h2 {
+            font-size: 12pt;
+            font-weight: 700;
+            margin: 0.9em 0 0.4em 0;
+            color: #000;
+            text-transform: uppercase;
+            border-bottom: 1px solid #000;
+            padding-bottom: 0.2em;
+        }
+
+        h3 {
+            font-size: 11pt;
+            font-weight: 700;
+            margin-bottom: 0.2em;
+            color: #000;
+        }
+
+        .subtitle {
+            font-size: 13pt;
+            font-weight: 400;
+            color: #333;
+            display: inline;
+            margin-left: 0.5em;
+        }
+
+        .title-row {
+            margin-bottom: 0.6em;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .location {
+            font-style: italic;
+            margin-right: 0.2em;
+        }
+
+        .contact {
+            font-size: 9.5pt;
+            margin-bottom: 0.8em;
+            line-height: 1.5;
+        }
+
+        .contact a {
+            color: #000;
+            text-decoration: underline;
+            margin-right: 0.7em;
+        }
+
+        .contact a:last-child {
+            margin-right: 0 !important;
+        }
+
+        section {
+            margin-bottom: 0.9em;
+        }
+
+        a {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        p {
+            margin-bottom: 0.6em;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 1.2em;
+        }
+
+        li {
+            margin-bottom: 0.3em;
+            text-align: justify;
+        }
+
+        .job {
+            margin-bottom: 0.8em;
+        }
+
+        .job-header {
+            margin-bottom: 0.3em;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .job-title {
+            font-weight: 700;
+            font-size: 10.5pt;
+        }
+
+        .company {
+            font-weight: 600;
+        }
+
+        .job-meta {
+            font-size: 9.5pt;
+            color: #333;
+            margin-bottom: 0.3em;
+        }
+
+        .skill-title {
+            font-weight: 700;
+            margin-bottom: 0;
+            flex-shrink: 0;
+        }
+
+        .skills-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 0.5em;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4em;
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .skills-list li {
+            margin-bottom: 0;
+        }
+
+        .skills-list li::after {
+            content: " •";
+        }
+
+        .skills-list li:last-child::after {
+            content: "";
+        }
+
+        .project {
+            margin-bottom: 0.6em;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.3em;
+        }
+
+        .project-name {
+            font-weight: 700;
+            font-size: 10pt;
+        }
+
+        .education-item {
+            margin-bottom: 0.5em;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.3em;
+        }
+
+        .degree {
+            font-weight: 700;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                line-height: 1.32;
+            }
+
+            section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="title-row">
+            <div>
+                <h1>Ali TabeshPour</h1>
+                <span class="subtitle"> Software Developer</span>
+            </div>
+            <span class="location">Italy</span>
+        </div>
+        <div class="contact">
+            <a href="https://ali-tabesh.tech" target="_blank">https://ali-tabesh.tech</a>
+            <a href="mailto:hi@ali-tabesh.tech">hi@ali-tabesh.tech</a>
+            <!-- private:phone -->
+            <a href="https://linkedin.com/in/alitabesh" target="_blank">linkedin.com/in/alitabesh</a>
+            <a href="https://github.com/alty-ir" target="_blank">github.com/alty-ir</a>
+        </div>
+    </header>
+
+    <section>
+        <!-- <h2>Professional Summary</h2> -->
+        <p>Software Developer with hands-on experience in full-stack web development, API integration, and 
+            collaborative software projects. Passionate about scientific computing and building tools that bridge 
+            complex computational models with user-friendly interfaces. Experienced working in multidisciplinary 
+            teams alongside AI/ML engineers and researchers. Eager to contribute to innovative simulation platforms 
+            while continuously learning new technologies and methodologies.</p>
+        <div class="skills-section">
+            <div class="skill-title">Programming Languages:</div>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>JavaScript/TypeScript</li>
+                <li>C#</li>
+                <li>SQL</li>
+            </ul>
+        </div>
+        <div class="skills-section">
+            <div class="skill-title">Frontend:</div>
+            <ul class="skills-list">
+                <li>Vue.js</li>
+                <li>Nuxt.js</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>HTML/CSS</li>
+                <li>Bootstrap</li>
+            </ul>
+        </div>
+        <div class="skills-section">
+            <div class="skill-title">Backend & APIs:</div>
+            <ul class="skills-list">
+                <li>Django</li>
+                <li>Node.js/Express</li>
+                <li>ASP.NET Core</li>
+                <li>RESTful APIs</li>
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+            </ul>
+        </div>
+        <div class="skills-section">
+            <div class="skill-title">Tools & DevOps:</div>
+            <ul class="skills-list">
+                <li>Git/GitHub</li>
+                <li>Docker</li>
+                <li>Linux</li>
+                <li>CI/CD (GitHub Actions)</li>
+                <li>Swagger/OpenAPI</li>
+                <li>Postman</li>
+            </ul>
+        </div>
+        <div> <b>Languages:</b> English (Professional/C1), Italian (Basic/A1), Persian (Native).</div>
+    </section>
+
+    <section>
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <div class="job-header">
+                <div><span class="job-title">Software Developer (Backend / Platform)</span> at <span class="company"><a
+                            href="https://vcvenglish.com">VCVEnglish Educational
+                            Group</a></span></div>
+                <span class="job-meta">Hybrid | Feb 2023 - Present</span>
+            </div>
+            <ul>
+                <li>Developed and maintained RESTful APIs using ASP.NET Core, integrating frontend applications 
+                    (Next.js/React) with backend computational services for an educational platform serving 100,000+ users.</li>
+                <li>Collaborated closely with AI/ML team to integrate an AI-powered adaptive learning system, 
+                    implementing API endpoints for intelligent tutoring, automated assessment generation, and 
+                    context-aware Q&A features.</li>
+                <li>Implemented comprehensive API documentation using Swagger/OpenAPI, wrote unit tests, and 
+                    maintained technical documentation to ensure code quality and team collaboration.</li>
+                <li>Set up CI/CD pipelines with GitHub Actions and Docker for automated testing and deployment, 
+                    improving development workflow and enabling reliable releases.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div><span class="job-title">Software Developer (Backend)</span> at <span class="company">Gardesh
+                        International Ltd.</span></div>
+                <span class="job-meta">Tehran, Iran | May 2021 - Dec 2022</span>
+            </div>
+            <ul>
+                <li>Built backend services using Node.js, Express, and PostgreSQL for a ticketing platform 
+                    processing 1,000+ daily transactions with high availability requirements.</li>
+                <li>Designed and implemented API integration layer connecting 5+ external airline systems, 
+                    handling data transformation, caching strategies, and error handling for reliable service communication.</li>
+                <li>Participated in software testing, debugging, and documentation practices to maintain 
+                    code quality and facilitate team onboarding.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Key Projects</h2>
+
+        <div class="project">
+            <div class="project-header">
+                <div>
+                    <span class="project-name">KiChiChi</span> — <span class="company">Full-Stack Web Application</span>
+                </div>
+                <a href="https://kichichi.co">https://kichichi.co</a>
+            </div>
+            <p>
+                Designed and developed a full-stack classifieds platform using <strong>Python/Django</strong> backend 
+                with PostgreSQL database and <strong>Vue.js/Nuxt.js</strong> frontend (SSR). Implemented RESTful APIs, 
+                JWT authentication, Redis caching, and integrated third-party services (Google OAuth, Stripe payments).</p>
+        </div>
+
+        <div class="project">
+            <div class="project-header">
+                <div>
+                    <span class="project-name">API Mate</span> — <span class="company">Open-Source Serverless Platform</span>
+                </div>
+                <a href="https://github.com/API-Mate">https://github.com/API-Mate</a>
+            </div>
+            <p>Developed a modular, serverless open-source application for content scheduling and distribution. 
+                Built with Vue.js frontend and Node.js backend, deployed as isolated serverless functions via 
+                OpenFaaS on Kubernetes (K3s). Demonstrates experience with modern cloud-native architectures and 
+                containerized deployments.</p>
+        </div>
+
+        <div class="project">
+            <div class="project-header">
+                <div>
+                    <span class="project-name">VCV Educational Platform</span> — <span class="company">Web Application (v1 & v2)</span>
+                </div>
+                <a href="https://vcv.ir">https://vcv.ir</a>
+            </div>
+            <p>
+                Developed two major versions of an educational platform: v1 with C#/ASP.NET WebForms, then 
+                modernized to v2 using ASP.NET Core MVC with improved architecture and maintainability supporting 50,000+ users.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="education-item">
+            <div class="education-header">
+                <div><span class="degree">Bachelor of Computer Engineering</span> — <a
+                        href="https://aut.ac.ir">Amirkabir University of Technology</a></div>
+                <span class="job-meta">Sep 2015 - Aug 2021</span>
+            </div>
+            <p style="margin-top: 0.3em; margin-bottom: 0;">Coursework: Data Structures, Algorithms, Software Engineering, Database Systems, Computer Networks</p>
+        </div>
+    </section>
+
+</body>
+
+</html>
